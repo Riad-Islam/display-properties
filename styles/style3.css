@@ -1,0 +1,26 @@
+.parent{
+    display: flex;
+    /* justify-content: center; */
+    /* align-items: center; */
+    height: auto;
+    /* justify-content: right; */
+    /* justify-content: space-around; */
+    /* justify-content: space-between; */
+    /* justify-content: space-evenly; */
+    gap: 10px;
+    /* flex-direction: column; */
+    /* justify-content: space-between; */
+    flex-wrap: wrap;
+    padding: 25px;
+    /* margin: 25px; */
+    background-color: antiquewhite;
+}
+
+.child{
+    border: 2px solid steelblue;
+    background-color: azure;
+    padding: 20px;
+    font-size: 25px;
+    margin: 10px 0;
+    /* display: inline; */
+}
